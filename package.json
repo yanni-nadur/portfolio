@@ -1,7 +1,7 @@
 {
     "name": "portfolio",
     "version": "3.0.0",
-    "description": "Personal portfolio for Yanni Nadur - Full Stack Software Engineer",
+    "description": "Personal portfolio for Yanni Ximenes - AI & Full Stack Software Engineer",
     "private": true,
     "type": "module",
     "scripts": {
@@ -16,7 +16,7 @@
         "fullstack",
         "typescript"
     ],
-    "author": "Yanni Nadur",
+    "author": "Yanni Ximenes",
     "license": "UNLICENSED",
     "dependencies": {
         "@react-spring/web": "^10.1.2",

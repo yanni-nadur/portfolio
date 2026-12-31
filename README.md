@@ -1,4 +1,4 @@
-# Yanni Nadur - Portfolio
+# Yanni Ximenes - Portfolio
 
 Personal portfolio presented as a desktop OS shell, with apps for contacts, calendar, photos, music, mail, and settings.
 

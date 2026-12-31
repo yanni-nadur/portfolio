@@ -13,27 +13,27 @@ export const profileLinks: ProfileLinks = {
 
 export const profileCopy: LocalizedPair<ProfileCopy> = {
     en: {
-        name: "Yanni Nadur",
-        role: "Full Stack & AI Software Engineer",
+        name: "Yanni Ximenes",
+        role: "Senior AI & Full Stack Software Engineer",
         status: "Available",
         statusMessage: "Open to new opportunities",
         aboutParagraphArray: [
-            "I'm a Full Stack & AI Software Engineer with over six years building web apps, backend systems, and scalable digital products. I work with React, Next.js, Angular, TypeScript, Node.js, and C#/.NET across the full lifecycle, from architecture and implementation to deployment.",
-            "I've shipped marketplaces, payment platforms, and inventory systems, with focus on APIs, microservices, distributed architecture, cloud infrastructure, and performance. Lately I've been building with LLMs, AI agents, model routing, contextual memory, and real-time streaming.",
-            "I care about technical challenges, clear collaboration, and decisions that balance architecture quality with business needs. My goal is to keep growing as an engineer and help build products that matter to the people who use them."
+            "I'm a Senior AI & Full Stack Software Engineer with over six years of experience building web applications, backend systems, and scalable solutions. I work with Angular, React, Next.js, TypeScript, Node.js, C#/.NET, ASP.NET Core, Entity Framework Core, Java, and Spring Boot across the full lifecycle, from architecture and implementation to deployment and support.",
+            "I have end-to-end experience with software architecture, REST APIs, data modeling, system integrations, payment platforms, and marketplaces. I also work with LLMs and AI, building conversational solutions with OpenAI and OpenRouter, model routing, agents and tools, contextual memory, intent classification, retrieval, and real-time SSE streaming.",
+            "I work with distributed systems, microservices, event-driven architectures, RabbitMQ, Amazon SQS and SNS, observability, and cloud infrastructure on AWS with Docker, Kubernetes, and CI/CD. I apply SOLID, Clean Architecture, Clean Code, Dependency Injection, DDD, and CQRS to build secure, scalable, maintainable products."
         ],
-        initials: "YN"
+        initials: "YX"
     },
     pt: {
-        name: "Yanni Nadur",
-        role: "Engenheiro de Software Full Stack & IA",
+        name: "Yanni Ximenes",
+        role: "Engenheiro de Software Sênior | IA & Full Stack",
         status: "Disponível",
         statusMessage: "Aberto a novas oportunidades",
         aboutParagraphArray: [
-            "Sou Engenheiro de Software Full Stack e IA, com mais de seis anos desenvolvendo aplicações web, sistemas backend e produtos digitais escaláveis. Trabalho com React, Next.js, Angular, TypeScript, Node.js e C#/.NET em todo o ciclo, da arquitetura e implementação à implantação.",
-            "Já atuei em marketplaces, plataformas de pagamento e gestão de estoque, com foco em APIs, microsserviços, arquiteturas distribuídas, cloud e performance. Também venho construindo soluções com LLMs, agentes de IA, roteamento de modelos, memória contextual e streaming em tempo real.",
-            "Gosto de desafios técnicos, colaboração clara e decisões que equilibrem qualidade de arquitetura com as necessidades do negócio. Meu objetivo é continuar evoluindo e ajudar a criar produtos que façam diferença para quem os utiliza."
+            "Sou Engenheiro de Software Sênior de IA e Full Stack, com mais de seis anos de experiência desenvolvendo aplicações web, sistemas backend e soluções escaláveis. Trabalho com Angular, React, Next.js, TypeScript, Node.js, C#/.NET, ASP.NET Core, Entity Framework Core, Java e Spring Boot em todo o ciclo, da arquitetura e implementação à implantação e suporte.",
+            "Tenho experiência de ponta a ponta com arquitetura de software, APIs REST, modelagem de dados, integrações entre sistemas, plataformas de pagamento e marketplaces. Também atuo com LLMs e IA, construindo soluções conversacionais com OpenAI e OpenRouter, roteamento de modelos, agentes e ferramentas, memória contextual, classificação de intenções, recuperação de informações e streaming em tempo real com SSE.",
+            "Trabalho com sistemas distribuídos, microsserviços, arquiteturas orientadas a eventos, RabbitMQ, Amazon SQS e SNS, observabilidade e infraestrutura em AWS com Docker, Kubernetes e CI/CD. Aplico SOLID, Clean Architecture, Clean Code, Dependency Injection, DDD e CQRS para construir produtos seguros, escaláveis e de fácil manutenção."
         ],
-        initials: "YN"
+        initials: "YX"
     }
 };

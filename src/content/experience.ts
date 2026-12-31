@@ -3,32 +3,58 @@ import type { ExperienceEntry } from "./types";
 // -- CONSTANTS
 export const experienceArray: ExperienceEntry[] = [
     {
+        id: "srm-asset",
+        concurrentGroup: null,
+        track: "career",
+        startDate: "2026-12-01",
+        endDate: null,
+        logo: "images/companies/srmasset.webp",
+        en: {
+            company: "SRM Asset",
+            role: "Software Engineer",
+            period: "December 2026 - Present",
+            location: "São Paulo, SP, Brazil",
+            bullets: [
+                "Software Engineer at SRM Asset, based in São Paulo, Brazil."
+            ]
+        },
+        pt: {
+            company: "SRM Asset",
+            role: "Engenheiro de Software",
+            period: "Dezembro 2026 - Atual",
+            location: "São Paulo, SP, Brasil",
+            bullets: [
+                "Engenheiro de Software na SRM Asset, atuando em São Paulo, Brasil."
+            ]
+        }
+    },
+    {
         id: "synorios-role",
         concurrentGroup: "sister",
         track: "career",
         startDate: "2026-02-01",
-        endDate: null,
+        endDate: "2026-12-31",
         logo: "images/companies/synorios.webp",
         en: {
             company: "Synorios",
-            role: "Software & AI Engineer",
-            period: "February 2026 - Present",
+            role: "Senior AI & Software Engineer",
+            period: "February 2026 - December 2026",
             location: "Miami, FL, United States (Remote)",
             bullets: [
-                "Developing a generative AI chat platform with Svelte 5, TypeScript, Node.js/Fastify, and Supabase, integrated with OpenAI and OpenRouter.",
-                "Implemented model routing, multilingual intent detection, contextual memory, and SSE streaming.",
-                "Optimized web search with prefetching, caching, metrics, and failure handling; built AI image generation/editing with quotas, idempotency, and concurrency controls."
+                "Developed a continuous synchronization platform between people and AI with structured memory, identity modeling, and multi-model orchestration using Svelte 5, Next.js, TypeScript, Node.js/Fastify, and Supabase/PostgreSQL.",
+                "Built conversational AI with OpenAI/OpenRouter model routing, intent detection, agentic tools, contextual memory, SSE streaming, and web search with caching and fallbacks.",
+                "Implemented authentication, OAuth, idempotency, and concurrency controls, plus multimodal features with usage limits and cost control."
             ]
         },
         pt: {
             company: "Synorios",
-            role: "Engenheiro de Software e IA",
-            period: "Fevereiro 2026 - Atual",
+            role: "Engenheiro de Software e IA Sênior",
+            period: "Fevereiro 2026 - Dezembro 2026",
             location: "Miami, FL, Estados Unidos (Remoto)",
             bullets: [
-                "Desenvolvendo uma plataforma de chat com IA generativa usando Svelte 5, TypeScript, Node.js/Fastify e Supabase, integrada a OpenAI e OpenRouter.",
-                "Implementei roteamento de modelos, identificação multilíngue de intenções, memória contextual e streaming SSE.",
-                "Otimizei a busca web com prefetch, cache, métricas e tratamento de falhas; desenvolvi geração/edição de imagens por IA com cotas, idempotência e controle de concorrência."
+                "Desenvolvi uma plataforma de sincronização contínua entre pessoas e IA com memória estruturada, modelagem de identidade e orquestração multimodelo usando Svelte 5, Next.js, TypeScript, Node.js/Fastify e Supabase/PostgreSQL.",
+                "Construí experiências conversacionais com roteamento OpenAI/OpenRouter, detecção de intenções, ferramentas agênticas, memória contextual, streaming SSE e busca web com cache e fallbacks.",
+                "Implementei autenticação, OAuth, idempotência e controle de concorrência, além de recursos multimodais com limites de uso e controle de custos."
             ]
         }
     },
@@ -37,28 +63,28 @@ export const experienceArray: ExperienceEntry[] = [
         concurrentGroup: "sister",
         track: "career",
         startDate: "2025-04-01",
-        endDate: null,
+        endDate: "2026-12-31",
         logo: "images/companies/bamhub.webp",
         en: {
             company: "BAMHUB | Business Lab",
             role: "Senior Full Stack Software Engineer",
-            period: "April 2025 - Present",
+            period: "April 2025 - December 2026",
             location: "Luxembourg (Remote)",
             bullets: [
-                "Developing end-to-end features with React, TypeScript, C#/.NET 8, ASP.NET Core Web API, Entity Framework Core, and PostgreSQL.",
-                "Implemented inventory/order management, ERPNext integration, and backend layering (controllers, services, repositories).",
-                "Built New Art Fiction marketplace flows with Stripe Checkout/Connect, idempotent webhooks, and Supabase RLS; optimized BAMHUB Business Home booking/availability."
+                "Built full-stack platforms, REST APIs, and transactional systems with React, Next.js, Preact, Svelte, TypeScript, Node.js, Fastify, Deno, C#/.NET 8, ASP.NET Core, and Entity Framework Core.",
+                "Delivered an integrated inventory and order management system with ERPNext integration and a layered backend (controllers, services, repositories).",
+                "Built New Art Fiction marketplace flows with Stripe Checkout/Connect, commissions, payouts, idempotent webhooks, concurrency controls, and Supabase RLS."
             ]
         },
         pt: {
             company: "BAMHUB | Business Lab",
             role: "Engenheiro de Software Full Stack Sênior",
-            period: "Abril 2025 - Atual",
+            period: "Abril 2025 - Dezembro 2026",
             location: "Luxemburgo (Remoto)",
             bullets: [
-                "Desenvolvendo funcionalidades de ponta a ponta com React, TypeScript, C#/.NET 8, ASP.NET Core Web API, Entity Framework Core e PostgreSQL.",
-                "Implementei estoque/gestão de pedidos, integração ERPNext e backend em camadas (controllers, serviços, repositórios).",
-                "Construí fluxos do marketplace New Art Fiction com Stripe Checkout/Connect, webhooks idempotentes e Supabase RLS; otimizei reservas/disponibilidade do BAMHUB Business Home."
+                "Desenvolvi plataformas full stack, APIs REST e sistemas transacionais com React, Next.js, Preact, Svelte, TypeScript, Node.js, Fastify, Deno, C#/.NET 8, ASP.NET Core e Entity Framework Core.",
+                "Entreguei um sistema integrado de gestão de estoque e pedidos com integração ERPNext e backend em camadas (controllers, services, repositories).",
+                "Implementei fluxos do marketplace New Art Fiction com Stripe Checkout/Connect, comissões, repasses, webhooks idempotentes, controle de concorrência e Supabase RLS."
             ]
         }
     },
@@ -75,9 +101,9 @@ export const experienceArray: ExperienceEntry[] = [
             period: "June 2022 - March 2025",
             location: "Oslo, Norway (Remote)",
             bullets: [
-                "Developed apps for international clients with React, Next.js, TypeScript, PHP/Laravel, Craft CMS, and C#/.NET integrations.",
-                "Implemented interactive event schedules and real-time updates for Kongsberg Agenda; listings and geolocation for Soloneiendom.",
-                "Optimized rendering, caching, and SQL queries - critical pages under one second."
+                "Developed web applications for international clients with React, Next.js, TypeScript, Craft CMS, C#/.NET, ASP.NET Core, and PHP/Laravel.",
+                "Built a shared component library used across multiple sites, plus interactive schedules for Kongsberg Agenda and listings with geolocation for Soloneiendom.",
+                "Optimized rendering, caching, and SQL queries, reaching sub-second load times on critical pages."
             ]
         },
         pt: {
@@ -86,9 +112,9 @@ export const experienceArray: ExperienceEntry[] = [
             period: "Junho 2022 - Março 2025",
             location: "Oslo, Noruega (Remoto)",
             bullets: [
-                "Desenvolvi aplicações para clientes internacionais com React, Next.js, TypeScript, PHP/Laravel, Craft CMS e integrações C#/.NET.",
-                "Implementei agendas interativas e atualizações em tempo real na Kongsberg Agenda; listagens e geolocalização na Soloneiendom.",
-                "Otimizei renderização, cache e consultas SQL - páginas críticas em menos de um segundo."
+                "Desenvolvi aplicações web para clientes internacionais com React, Next.js, TypeScript, Craft CMS, C#/.NET, ASP.NET Core e PHP/Laravel.",
+                "Construí uma biblioteca de componentes compartilhada usada em vários sites, além de programações interativas para a Kongsberg Agenda e listagens com geolocalização para a Soloneiendom.",
+                "Otimizei renderização, cache e consultas SQL, alcançando carregamento inferior a um segundo em páginas críticas."
             ]
         }
     },
@@ -101,22 +127,24 @@ export const experienceArray: ExperienceEntry[] = [
         logo: "images/companies/futurebrand.webp",
         en: {
             company: "FutureBrand São Paulo",
-            role: "Full Stack Web Developer",
+            role: "Full Stack Developer",
             period: "October 2021 - June 2022",
             location: "São Paulo, SP, Brazil",
             bullets: [
-                "Developed React and Next.js interfaces integrated with REST APIs and C#/.NET services, focused on responsive design, accessibility, SEO, and performance.",
-                "Led the technical delivery of the Milênio Capital website, including interfaces, integrations, and deployment."
+                "Developed web applications and interactive experiences for multiple brands using React, Next.js, TypeScript, JavaScript, and C#/.NET/ASP.NET Core.",
+                "Delivered the Milênio Capital financial platform with responsive interfaces, GSAP animations, and backend/API integrations.",
+                "Improved performance, SEO, accessibility, and Core Web Vitals through code splitting, asset optimization, and reusable components."
             ]
         },
         pt: {
             company: "FutureBrand São Paulo",
-            role: "Desenvolvedor Web Full Stack",
+            role: "Desenvolvedor Full Stack",
             period: "Outubro 2021 - Junho 2022",
             location: "São Paulo, SP, Brasil",
             bullets: [
-                "Desenvolvi interfaces React e Next.js integradas a APIs REST e serviços C#/.NET, com foco em responsividade, acessibilidade, SEO e performance.",
-                "Liderei a entrega técnica do site Milênio Capital, incluindo interfaces, integrações e publicação."
+                "Desenvolvi aplicações web e experiências interativas para diversas marcas com React, Next.js, TypeScript, JavaScript e C#/.NET/ASP.NET Core.",
+                "Entreguei a plataforma financeira Milênio Capital com interfaces responsivas, animações em GSAP e integrações de backend e APIs.",
+                "Melhorei performance, SEO, acessibilidade e Core Web Vitals com code splitting, otimização de assets e componentes reutilizáveis."
             ]
         }
     },
@@ -129,20 +157,24 @@ export const experienceArray: ExperienceEntry[] = [
         logo: "images/companies/tinpix.webp",
         en: {
             company: "Tinpix",
-            role: "Web Development Intern",
+            role: "Software Engineering Intern",
             period: "June 2021 - October 2021",
             location: "São Paulo, SP, Brazil",
             bullets: [
-                "Created reusable components using WordPress, React, and JavaScript."
+                "Developed frontend interfaces and REST APIs using JavaScript, SCSS, C#/.NET, and ASP.NET.",
+                "Worked with PHP/CMS applications and MySQL integrations on the Prêmio Dupont content platform.",
+                "Built reusable components and responsive interfaces from Figma layouts, using Git, code reviews, and agile practices."
             ]
         },
         pt: {
             company: "Tinpix",
-            role: "Estagiário de Desenvolvimento Web",
+            role: "Estagiário de Engenharia de Software",
             period: "Junho 2021 - Outubro 2021",
             location: "São Paulo, SP, Brasil",
             bullets: [
-                "Criei componentes reutilizáveis com WordPress, React e JavaScript."
+                "Desenvolvi interfaces frontend e APIs REST com JavaScript, SCSS, C#/.NET e ASP.NET.",
+                "Atuei em aplicações PHP/CMS e integrações com MySQL na plataforma de conteúdo Prêmio Dupont.",
+                "Construí componentes reutilizáveis e interfaces responsivas a partir de layouts do Figma, com Git, code reviews e metodologias ágeis."
             ]
         }
     },
@@ -159,8 +191,9 @@ export const experienceArray: ExperienceEntry[] = [
             period: "May 2020 - Present",
             location: "São Paulo, SP, Brazil (Remote)",
             bullets: [
-                "Developing websites and web systems for small and medium-sized businesses - requirements through hosting and maintenance.",
-                "Delivered projects with WordPress, HTML, CSS, JavaScript, C#/.NET, PHP, and MySQL, including Nutri Karen Oliveira and Espaço Yoga Somos Um."
+                "Working independently with small businesses and individual clients, delivering websites and web systems from requirements and scope to deployment and maintenance.",
+                "Developed responsive sites with WordPress, HTML, CSS, JavaScript, and custom components, plus web systems with C#/.NET, ASP.NET, and REST API integrations.",
+                "Delivered projects such as Nutri Karen Oliveira and Espaço Yoga Somos Um, handling hosting, domains, updates, and direct client communication."
             ]
         },
         pt: {
@@ -169,8 +202,37 @@ export const experienceArray: ExperienceEntry[] = [
             period: "Maio 2020 - Atual",
             location: "São Paulo, SP, Brasil (Remoto)",
             bullets: [
-                "Desenvolvendo sites e sistemas web para pequenos e médios negócios - do levantamento de requisitos à hospedagem e manutenção.",
-                "Entreguei projetos com WordPress, HTML, CSS, JavaScript, C#/.NET, PHP e MySQL, incluindo Nutri Karen Oliveira e Espaço Yoga Somos Um."
+                "Atuo de forma independente com pequenas empresas e clientes individuais, entregando sites e sistemas web do levantamento de requisitos ao deploy e manutenção.",
+                "Desenvolvi sites responsivos com WordPress, HTML, CSS, JavaScript e componentes personalizados, além de sistemas web com C#/.NET, ASP.NET e integrações com APIs REST.",
+                "Entreguei projetos como Nutri Karen Oliveira e Espaço Yoga Somos Um, cuidando de hospedagem, domínios, atualizações e contato direto com clientes."
+            ]
+        }
+    },
+    {
+        id: "grupo-lc",
+        concurrentGroup: null,
+        track: "career",
+        startDate: "2020-03-01",
+        endDate: "2020-05-31",
+        logo: null,
+        en: {
+            company: "Grupo LC",
+            role: "Mobile Systems Analyst",
+            period: "March 2020 - May 2020",
+            location: "São Paulo, SP, Brazil",
+            bullets: [
+                "Tested and validated Android applications and mobile systems, investigating unexpected behaviors and reproducing bugs.",
+                "Documented test results and issues, supporting stability and quality improvements across mobile applications."
+            ]
+        },
+        pt: {
+            company: "Grupo LC",
+            role: "Analista de Sistemas Mobile",
+            period: "Março 2020 - Maio 2020",
+            location: "São Paulo, SP, Brasil",
+            bullets: [
+                "Realizei testes e validação de aplicações Android e sistemas mobile, investigando comportamentos inesperados e reproduzindo erros.",
+                "Documentei resultados de testes e problemas encontrados, apoiando a estabilidade e a qualidade das aplicações mobile."
             ]
         }
     },
@@ -183,7 +245,7 @@ export const experienceArray: ExperienceEntry[] = [
         logo: null,
         en: {
             company: "Intermeio Soluções de Pagamento",
-            role: ".NET Development Intern",
+            role: "Software Engineering Intern | .NET",
             period: "September 2019 - January 2020",
             location: "São Paulo, SP, Brazil",
             bullets: [
@@ -193,7 +255,7 @@ export const experienceArray: ExperienceEntry[] = [
         },
         pt: {
             company: "Intermeio Soluções de Pagamento",
-            role: "Estagiário .NET",
+            role: "Estagiário de Engenharia de Software | .NET",
             period: "Setembro 2019 - Janeiro 2020",
             location: "São Paulo, SP, Brasil",
             bullets: [
@@ -227,6 +289,32 @@ export const experienceArray: ExperienceEntry[] = [
             bullets: [
                 "GPA equivalente: 3,56/4,0.",
                 "Bolsa integral por mérito acadêmico."
+            ]
+        }
+    },
+    {
+        id: "ccaa",
+        concurrentGroup: null,
+        track: "education",
+        startDate: "2015-01-01",
+        endDate: "2016-12-31",
+        logo: null,
+        en: {
+            company: "CCAA",
+            role: "English as a Second Language",
+            period: "2015 - 2016",
+            location: "Brazil",
+            bullets: [
+                "English language program focused on conversation, grammar, and fluency."
+            ]
+        },
+        pt: {
+            company: "CCAA",
+            role: "Ensino de Inglês como Segundo Idioma",
+            period: "2015 - 2016",
+            location: "Brasil",
+            bullets: [
+                "Curso de inglês com foco em conversação, gramática e fluência."
             ]
         }
     }
